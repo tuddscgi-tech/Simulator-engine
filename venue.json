@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "build": "0.4.3",
+  "module": "venue",
+  "venue_name": "Engine",
+  "venue_id": "Engine_venue_1",
+  "difficulty": 2,
+  "fish_stocks": [
+    {
+      "species": "Rudd",
+      "stock_level": 5
+    }
+  ],
+  "exported_at": "2026-12-01T15:28:05.623Z"
+}
